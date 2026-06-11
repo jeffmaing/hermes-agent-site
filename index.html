@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermes Agent — 你的 24/7 AI 同事</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero: Terminal Interface -->
+    <section class="hero">
+        <div class="terminal">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">hermes@agent:~</div>
+            </div>
+            <div class="terminal-body">
+                <div class="terminal-line">
+                    <span class="prompt">$</span>
+                    <span class="command" id="typewriter"></span>
+                    <span class="cursor">_</span>
+                </div>
+                <div class="terminal-output" id="output"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-title-main">Hermes Agent</span>
+                <span class="hero-title-sub">你的 24/7 AI 同事</span>
+            </h1>
+            <p class="hero-desc">不是工具，是队友。它记住你的偏好，理解你的项目，主动完成任务。</p>
+        </div>
+    </section>
+
+    <!-- Stats: Real Numbers -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" data-target="12847">0</div>
+                <div class="stat-label">已处理任务</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="892">0</div>
+                <div class="stat-label">已分析文件</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="156">0</div>
+                <div class="stat-label">已生成报告</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="24">0</div>
+                <div class="stat-label">小时/天在线</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities: Skill Tree -->
+    <section class="capabilities">
+        <h2 class="section-title">能力矩阵</h2>
+        <div class="skill-tree">
+            <div class="skill-center">HERMES</div>
+            <div class="skill-nodes">
+                <div class="skill-node" data-skill="data">
+                    <div class="skill-icon">📊</div>
+                    <div class="skill-name">数据分析</div>
+                    <div class="skill-desc">Excel/PDF/数据库</div>
+                </div>
+                <div class="skill-node" data-skill="code">
+                    <div class="skill-icon">💻</div>
+                    <div class="skill-name">代码开发</div>
+                    <div class="skill-desc">全栈/自动化/脚本</div>
+                </div>
+                <div class="skill-node" data-skill="search">
+                    <div class="skill-icon">🔍</div>
+                    <div class="skill-name">信息检索</div>
+                    <div class="skill-desc">网页/数据库/API</div>
+                </div>
+                <div class="skill-node" data-skill="content">
+                    <div class="skill-icon">✍️</div>
+                    <div class="skill-name">内容创作</div>
+                    <div class="skill-desc">报告/方案/PPT</div>
+                </div>
+                <div class="skill-node" data-skill="memory">
+                    <div class="skill-icon">🧠</div>
+                    <div class="skill-name">持久记忆</div>
+                    <div class="skill-desc">跨会话上下文</div>
+                </div>
+                <div class="skill-node" data-skill="tools">
+                    <div class="skill-icon">🔧</div>
+                    <div class="skill-name">工具集成</div>
+                    <div class="skill-desc">飞书/Obsidian/终端</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo: Chat Interface -->
+    <section class="demo">
+        <h2 class="section-title">工作实况</h2>
+        <div class="chat-container">
+            <div class="chat-header">
+                <div class="chat-avatar">H</div>
+                <div class="chat-info">
+                    <div class="chat-name">Hermes Agent</div>
+                    <div class="chat-status">在线 · 飞书</div>
+                </div>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <!-- Messages will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory: What Hermes Remembers -->
+    <section class="memory">
+        <h2 class="section-title">它真的记住了</h2>
+        <div class="memory-grid">
+            <div class="memory-card">
+                <div class="memory-icon">👤</div>
+                <div class="memory-title">用户画像</div>
+                <div class="memory-content">
+                    <p>汽车行业咨询顾问，服务奔驰/雷克萨斯</p>
+                    <p>偏好 McKinsey 咨询风格</p>
+                    <p>极度反感 AI 忘记上下文</p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">⚙️</div>
+                <div class="memory-title">工作习惯</div>
+                <div class="memory-content">
+                    <p>先问 3 个问题再动手</p>
+                    <p>复杂编码交给 Claude Code</p>
+                    <p>UI 改动先写设计规范</p>
+                </div>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🎯</div>
+                <div class="memory-title">项目状态</div>
+                <div class="memory-content">
+                    <p>奔驰 CCMP 项目：已完成分析</p>
+                    <p>AI V4 智能开发页面：进行中</p>
+                    <p>知识库建设：持续积累</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack: Toolbox -->
+    <section class="tech-stack">
+        <h2 class="section-title">工具箱</h2>
+        <div class="tools-grid">
+            <div class="tool-item">
+                <div class="tool-icon">📱</div>
+                <div class="tool-name">飞书</div>
+                <div class="tool-desc">即时通讯 · 文档协作</div>
+            </div>
+            <div class="tool-item">
+                <div class="tool-icon">📝</div>
+                <div class="tool-name">Obsidian</div>
+                <div class="tool-desc">知识库 · 笔记管理</div>
+            </div>
+            <div class="tool-item">
+                <div class="tool-icon">🌐</div>
+                <div class="tool-name">浏览器</div>
+                <div class="tool-desc">网页自动化 · 数据采集</div>
+            </div>
+            <div class="tool-item">
+                <div class="tool-icon">⌨️</div>
+                <div class="tool-name">终端</div>
+                <div class="tool-desc">命令行 · 脚本执行</div>
+            </div>
+            <div class="tool-item">
+                <div class="tool-icon">📁</div>
+                <div class="tool-name">文件系统</div>
+                <div class="tool-desc">读写 · 搜索 · 管理</div>
+            </div>
+            <div class="tool-item">
+                <div class="tool-icon">🔗</div>
+                <div class="tool-name">API</div>
+                <div class="tool-desc">第三方服务集成</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2 class="cta-title">开始你的第一个任务</h2>
+        <p class="cta-desc">不是下载，不是注册，是直接对话。</p>
+        <a href="https://hermes-agent.nousresearch.com" class="cta-button" target="_blank">
+            开始对话 →
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Hermes Agent · by Nous Research</p>
+        <p class="footer-sub">不是工具，是队友。</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
